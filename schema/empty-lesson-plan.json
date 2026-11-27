@@ -1,0 +1,78 @@
+{
+  "title": "طرح درس آموزشی با زمینه فلسفی",
+  "identity": {
+    "subject": "علوم تجربی",
+    "grade": "",
+    "topic": "",
+    "date": "00/0/1405",
+    "studentCount": "۳۵ نفر",
+    "duration": "۹۰ دقیقه",
+    "teachingMethod": "",
+    "generalObjective": "",
+    "materials": ""
+  },
+  "overview": [
+    {
+      "row": 1,
+      "step": "اصول فلسفی (متافیزیک) — پیش از تجربه و فرضیه‌سازی",
+      "principles": ["اصل شناخت‌پذیری طبیعت", "اصل علیت"],
+      "teacherApplication": ""
+    },
+    {
+      "row": 2,
+      "step": "آموزش مفاهیم به کمک تجربه و آزمایش",
+      "principles": [
+        "مشاهده",
+        "فرضیه‌سازی",
+        "تکرارپذیری، تصدیق و پیش‌گویی",
+        "نظریه‌سازی (شامل قوانین و شرایط اولیه)"
+      ],
+      "teacherApplication": ""
+    },
+    {
+      "row": 3,
+      "step": "اصول فلسفی (متافیزیک) — پس از تجربه",
+      "principles": ["اصل یکنواختی طبیعت", "اصل ضرورت علی و تفکر انتقادی"],
+      "teacherApplication": ""
+    }
+  ],
+  "step1": {
+    "heading": "گام اول: اصول فلسفی پیش از تجربه و فرضیه‌سازی",
+    "teacherActivity": "",
+    "knowabilityOfNature": "",
+    "causation": "",
+    "conceptualDistinction": ""
+  },
+  "step2": {
+    "heading": "گام دوم: آموزش مفاهیم با تجربه و آزمایش",
+    "activity1": {
+      "philosophicalQuestion1": "",
+      "philosophicalQuestion2": "",
+      "studentActivity": "",
+      "principleInFocus": ""
+    },
+    "activity2": {
+      "expectedResult": ""
+    },
+    "activity3": {
+      "philosophicalQuestion": "",
+      "intendedResult": ""
+    }
+  },
+  "step3": {
+    "heading": "گام سوم: اصول فلسفی (پس از تجربه) نتیجه‌گیری و تعمیم فلسفی",
+    "uniformityOfNature": "",
+    "causalNecessity": "",
+    "criticalThinking": ""
+  },
+  "conceptualSummary": [
+    ["", ""],
+    ["", ""],
+    ["", ""],
+    ["", ""],
+    ["", ""]
+  ],
+  "scientificResult": "",
+  "finalAssessment": "",
+  "finalSynthesis": ""
+}

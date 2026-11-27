@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mahdisandughdaran-sys/tarh-dars-falsafe/schema/lesson-plan.schema.json",
+  "title": "طرح درس آموزشی با زمینه فلسفی",
+  "description": "قرارداد ماشینی قالب. additionalProperties همه‌جا false است. عنوان‌ها و اصول ثابت‌اند. فقط مقدار خانه‌های محتوایی با موضوع عوض می‌شود.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "identity",
+    "overview",
+    "step1",
+    "step2",
+    "step3",
+    "conceptualSummary",
+    "scientificResult",
+    "finalAssessment",
+    "finalSynthesis"
+  ],
+  "properties": {
+    "title": {
+      "const": "طرح درس آموزشی با زمینه فلسفی"
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subject",
+        "grade",
+        "topic",
+        "date",
+        "studentCount",
+        "duration",
+        "teachingMethod",
+        "generalObjective",
+        "materials"
+      ],
+      "properties": {
+        "subject": {
+          "type": "string",
+          "description": "نام درس. پیش‌فرض قالب: علوم تجربی. فقط اگر صریحاً خواسته شود عوض می‌شود."
+        },
+        "grade": { "type": "string", "minLength": 1 },
+        "topic": { "type": "string", "minLength": 1 },
+        "date": {
+          "type": "string",
+          "description": "اگر تاریخ واقعی نباشد همان 00/0/1405 می‌ماند."
+        },
+        "studentCount": { "type": "string" },
+        "duration": { "type": "string" },
+        "teachingMethod": { "type": "string", "minLength": 1 },
+        "generalObjective": { "type": "string", "minLength": 1 },
+        "materials": { "type": "string", "minLength": 1 }
+      }
+    },
+    "overview": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["row", "step", "principles", "teacherApplication"],
+          "properties": {
+            "row": { "const": 1 },
+            "step": { "const": "اصول فلسفی (متافیزیک) — پیش از تجربه و فرضیه‌سازی" },
+            "principles": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "prefixItems": [
+                { "const": "اصل شناخت‌پذیری طبیعت" },
+                { "const": "اصل علیت" }
+              ]
+            },
+            "teacherApplication": { "type": "string", "minLength": 1 }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["row", "step", "principles", "teacherApplication"],
+          "properties": {
+            "row": { "const": 2 },
+            "step": { "const": "آموزش مفاهیم به کمک تجربه و آزمایش" },
+            "principles": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "prefixItems": [
+                { "const": "مشاهده" },
+                { "const": "فرضیه‌سازی" },
+                { "const": "تکرارپذیری، تصدیق و پیش‌گویی" },
+                { "const": "نظریه‌سازی (شامل قوانین و شرایط اولیه)" }
+              ]
+            },
+            "teacherApplication": { "type": "string", "minLength": 1 }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["row", "step", "principles", "teacherApplication"],
+          "properties": {
+            "row": { "const": 3 },
+            "step": { "const": "اصول فلسفی (متافیزیک) — پس از تجربه" },
+            "principles": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "prefixItems": [
+                { "const": "اصل یکنواختی طبیعت" },
+                { "const": "اصل ضرورت علی و تفکر انتقادی" }
+              ]
+            },
+            "teacherApplication": { "type": "string", "minLength": 1 }
+          }
+        }
+      ]
+    },
+    "step1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["heading", "teacherActivity", "knowabilityOfNature", "causation", "conceptualDistinction"],
+      "properties": {
+        "heading": { "const": "گام اول: اصول فلسفی پیش از تجربه و فرضیه‌سازی" },
+        "teacherActivity": { "type": "string", "minLength": 1 },
+        "knowabilityOfNature": {
+          "type": "string",
+          "minLength": 1,
+          "description": "شرح اصل شناخت‌پذیری طبیعت روی موضوع همین جلسه."
+        },
+        "causation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "شرح اصل علیت روی موضوع همین جلسه."
+        },
+        "conceptualDistinction": {
+          "type": "string",
+          "minLength": 1,
+          "description": "فقط در شرح گام اول. به جدول کلان اضافه نمی‌شود."
+        }
+      }
+    },
+    "step2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["heading", "activity1", "activity2", "activity3"],
+      "properties": {
+        "heading": { "const": "گام دوم: آموزش مفاهیم با تجربه و آزمایش" },
+        "activity1": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "philosophicalQuestion1",
+            "philosophicalQuestion2",
+            "studentActivity",
+            "principleInFocus"
+          ],
+          "properties": {
+            "philosophicalQuestion1": { "type": "string", "minLength": 1 },
+            "philosophicalQuestion2": {
+              "type": "string",
+              "minLength": 1,
+              "description": "پرسش دوم باید با پرسش اول فرق داشته باشد. برچسب حذف یا ادغام نمی‌شود."
+            },
+            "studentActivity": { "type": "string", "minLength": 1 },
+            "principleInFocus": { "type": "string", "minLength": 1 }
+          }
+        },
+        "activity2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["expectedResult"],
+          "properties": {
+            "expectedResult": {
+              "type": "string",
+              "minLength": 1,
+              "description": "برچسب ثابت: نتیجه مورد انتظار. پیش‌گویی، پیش از تمام شدن آزمایش."
+            }
+          }
+        },
+        "activity3": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["philosophicalQuestion", "intendedResult"],
+          "properties": {
+            "philosophicalQuestion": { "type": "string", "minLength": 1 },
+            "intendedResult": {
+              "type": "string",
+              "minLength": 1,
+              "description": "برچسب ثابت: نتیجه ی مورد نظر. باید قانون و شرایط اولیه را در خود داشته باشد."
+            }
+          }
+        }
+      }
+    },
+    "step3": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["heading", "uniformityOfNature", "causalNecessity", "criticalThinking"],
+      "properties": {
+        "heading": {
+          "const": "گام سوم: اصول فلسفی (پس از تجربه) نتیجه‌گیری و تعمیم فلسفی"
+        },
+        "uniformityOfNature": { "type": "string", "minLength": 1 },
+        "causalNecessity": { "type": "string", "minLength": 1 },
+        "criticalThinking": {
+          "type": "string",
+          "minLength": 1,
+          "description": "برچسب ثابت بدون پیشوند اصل: تفکر انتقادی."
+        }
+      }
+    },
+    "conceptualSummary": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "description": "پنج ردیف، هر ردیف دقیقاً دو خانه. سطر عنوان ندارد.",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "string", "minLength": 1 }
+      }
+    },
+    "scientificResult": { "type": "string", "minLength": 1 },
+    "finalAssessment": { "type": "string", "minLength": 1 },
+    "finalSynthesis": {
+      "type": "string",
+      "minLength": 1,
+      "description": "متن جمع‌بندی نهایی. خودش بعد از عبارت ثابت «در این طرح درس فلسفی:» می‌آید؛ آن عبارت را تکرار نکن مگر اینکه کل پاراگراف از همان‌جا شروع شود.",
+      "pattern": "^در این طرح درس فلسفی:"
+    }
+  }
+}
